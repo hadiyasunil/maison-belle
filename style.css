@@ -1,0 +1,689 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f8f5ef;
+    color: #493d35;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: #fffdf9;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #8c6d52;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #493d35;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #b18b64;
+}
+.hero {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 70px 10%;
+    background: #f1e9df;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.tagline {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #997858;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 76px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero p:not(.tagline) {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 30px;
+    background-color: #927254;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #6f523b;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background-color: #fffdf9;
+    font-size: 12px;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+.about-preview {
+    text-align: center;
+    padding: 90px 15%;
+    background-color: #fffdf9;
+}
+
+.about-preview h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.about-preview p:not(.tagline) {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    font-size: 15px;
+}
+.featured-services {
+    text-align: center;
+    padding: 90px 8%;
+    background-color: #f8f5ef;
+}
+
+.featured-services h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.services-intro {
+    margin-bottom: 45px;
+    font-size: 15px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.service-card {
+    flex: 1;
+    padding: 40px 25px;
+    background-color: #fffdf9;
+    border: 1px solid #e8ded1;
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+.testimonials {
+    text-align: center;
+    padding: 90px 8%;
+    background-color: #fffdf9;
+}
+
+.testimonials h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 45px;
+}
+
+.review-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.review-card {
+    flex: 1;
+    padding: 35px 25px;
+    background-color: #f8f5ef;
+    border: 1px solid #e8ded1;
+}
+
+.review-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.review-card h4 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #927254;
+}
+.booking-banner {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #e9dfd2, #d8c4ad);
+}
+
+.booking-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 18px;
+}
+
+.booking-banner p:not(.tagline) {
+    font-size: 15px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+.about-hero {
+    min-height: 55vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #e9dfd2, #f8f5ef);
+}
+
+.about-hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 62px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about-hero p:not(.tagline) {
+    font-size: 15px;
+    line-height: 1.8;
+}
+.our-story {
+    padding: 90px 15%;
+    background-color: #fffdf9;
+    text-align: center;
+}
+
+.story-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.story-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.story-content p:not(.tagline) {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+.our-approach {
+    text-align: center;
+    padding: 90px 8%;
+    background-color: #f8f5ef;
+}
+
+.our-approach h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 45px;
+}
+
+.approach-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.approach-card {
+    flex: 1;
+    padding: 35px 25px;
+    background-color: #fffdf9;
+    border: 1px solid #e8ded1;
+}
+
+.approach-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.approach-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+.services-hero {
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #e9dfd2, #f8f5ef);
+}
+
+.services-hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.services-hero p:not(.tagline) {
+    font-size: 15px;
+    line-height: 1.8;
+}
+.service-list {
+    padding: 90px 8%;
+    text-align: center;
+    background-color: #fffdf9;
+}
+
+.service-list h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin-bottom: 45px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+.service-item {
+    background-color: #f8f5ef;
+    padding-bottom: 25px;
+    text-align: left;
+    border: 1px solid #e8ded1;
+}
+
+.service-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin: 22px 20px 10px;
+}
+
+.service-item p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 20px;
+}
+
+/* Packages page styles */
+
+.packages-hero {
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #e9dfd2, #f8f5ef);
+}
+
+.packages-hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.packages-hero p:not(.tagline) {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.packages-section {
+    padding: 90px 8%;
+    text-align: center;
+    background-color: #fffdf9;
+}
+
+.packages-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 45px;
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    padding: 35px 25px;
+    background-color: #f5e1e3;
+    border: 1px solid #e8ded1;
+    text-align: left;
+}
+
+.package-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.package-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.package-card ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.package-card li {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.package-card h4 {
+    font-size: 20px;
+    color: #927254;
+    font-weight: 600;
+}
+
+.price-note {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #8c7765;
+}
+
+/* Contact page styles */
+
+.contact-hero {
+    min-height: 45vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(135deg, #e9dfd2, #f8f5ef);
+}
+
+.contact-hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 60px);
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.contact-hero p:not(.tagline) {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    padding: 90px 10%;
+    background-color: #fffdf9;
+}
+
+.contact-info h2,
+.booking-form h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.contact-info > p:not(.tagline) {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    margin-bottom: 30px;
+}
+
+.contact-detail h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.contact-detail p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.booking-form {
+    padding: 40px;
+    background-color: #f8f5ef;
+    border: 1px solid #e8ded1;
+}
+
+.booking-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-form label {
+    font-size: 13px;
+    margin-bottom: 8px;
+    margin-top: 18px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e1d5c8;
+    background-color: #fffdf9;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: #493d35;
+    outline: none;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    border-color: #927254;
+}
+
+.booking-form textarea {
+    resize: vertical;
+    margin-bottom: 25px;
+}
+
+.booking-form button {
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+}
+
+#formMessage {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #6f523b;
+    line-height: 1.6;
+}
+
+/* Responsive design for tablets and mobile phones */
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .service-container,
+    .review-container,
+    .approach-container {
+        flex-wrap: wrap;
+    }
+
+    .service-card,
+    .review-card,
+    .approach-card {
+        flex: 1 1 250px;
+    }
+
+    .service-grid,
+    .package-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 22px 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .about-preview,
+    .featured-services,
+    .testimonials,
+    .our-story,
+    .our-approach,
+    .service-list,
+    .packages-section {
+        padding: 60px 7%;
+    }
+
+    .service-grid,
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-hero h2,
+    .packages-hero h2 {
+        font-size: 42px;
+    }
+
+    .booking-form {
+        padding: 25px 18px;
+    }
+
+    .contact-section {
+        padding: 60px 7%;
+        gap: 35px;
+    }
+
+    .booking-banner {
+        padding: 60px 7%;
+    }
+}

@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Maison Belle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MAISON BELLE</h1>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="services.html">SERVICES</a>
+            <a href="packages.html">PACKAGES</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <p class="tagline">WE WOULD LOVE TO HEAR FROM YOU</p>
+            <h2>Let's Make Time for You.</h2>
+            <p>Have a question or ready to book your next visit? Get in touch with us.</p>
+        </section>
+
+        <section class="contact-section">
+
+            <div class="contact-info">
+                <p class="tagline">GET IN TOUCH</p>
+                <h2>We're Here for You.</h2>
+                <p>Whether you need help choosing a treatment or want to plan your next self-care visit, we'd be happy to help.</p>
+
+                <div class="contact-detail">
+                    <h3>Our Location</h3>
+                    <p>Kollam, Kerala, India</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Opening Hours</h3>
+                    <p>Monday – Saturday: 10 AM – 7 PM</p>
+                    <p>Sunday: 10 AM – 2 PM</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Appointments</h3>
+                    <p>Send us an enquiry using the form, and we'll get back to you.</p>
+                </div>
+            </div>
+
+            <div class="booking-form">
+                <p class="tagline">BOOK YOUR VISIT</p>
+                <h2>Send an Enquiry</h2>
+
+                <form id="bookingForm">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+
+                    <label for="service">Choose a Service</label>
+                    <select id="service" required>
+                        <option value="">Select a service</option>
+                        <option>Hair & Styling</option>
+                        <option>Skin & Facials</option>
+                        <option>Manicure & Pedicure</option>
+                        <option>Bridal Makeup</option>
+                        <option>Waxing & Threading</option>
+                        <option>Spa & Relaxation</option>
+                        <option>Beauty Packages</option>
+                    </select>
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" rows="5" placeholder="Tell us what you need..."></textarea>
+
+                    <button type="submit" class="btn">SUBMIT ENQUIRY</button>
+
+                    <p id="formMessage"></p>
+
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>MAISON BELLE · KOLLAM, KERALA</p>
+        <p>Beauty is an experience.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
