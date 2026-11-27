@@ -427,7 +427,7 @@ footer {
 
 .package-card {
     padding: 35px 25px;
-    background-color: #f8f5ef;
+    background: linear-gradient(135deg, #e9dfd2, #d8c4ad);
     border: 1px solid #e8ded1;
     text-align: left;
 }
